@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+
+    <nav class="navbar navbar-dark bg-dark navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" asp-controller="Users" asp-action="Index">
+                MVC Task
+            </a>
+
+            <div>
+                <a class="nav-link text-white"
+                   asp-controller="Users"
+                   asp-action="Create">
+                    Create User
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container ">
+
+
+        <h1> @RenderSection("MainHeading", required: false)</h1>
+   
+        @RenderBody()
+
+    </div>
+
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        All Rights Reserved
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+
+</body>
+</html>

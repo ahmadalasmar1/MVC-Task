@@ -1,0 +1,17 @@
+﻿@{
+    Layout = "_mainLayout";
+}
+@model List<User>
+@section MainHeading {
+            Users List
+}
+
+<a href="/Users/Create" class="btn btn-primary">Create New User</a>
+@foreach (var u in Model)
+{
+    <h4>Name :@u.Name</h4>
+    <a href="/Users/Details/@u.Id" class="btn btn-secondary">Details</a>
+    <a href="/Users/Edit/@u.Id" class="btn btn-secondary">Edit</a>
+    <a href="/Users/Delete/@u.Id" class="btn btn-danger">Delete</a>
+
+}

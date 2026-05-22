@@ -1,0 +1,27 @@
+﻿@{
+    Layout = "_mainLayout";
+}
+@model User
+
+@section MainHeading {
+        Edit
+}
+<form method="post" action="/Users/Update">
+    <input type="hidden" name="Id" value="@Model.Id">
+    <dev>
+        <label for="Name">Name</label>
+        <input type="text" id="Name" name="Name" placeholder="Name" class="form-control" value="@Model.Name" required>
+    </dev>
+    <div>
+        <label for="Age">Age</label>
+        <input type="number" id="Age" name="Age" placeholder="Age" class="form-control" value="@Model.Age" required>
+    </div>
+    <div>
+        <label for="City">City</label>
+        <input type="text" id="City" name="City" placeholder="City" class="form-control" value="@Model.City" required>
+    </div>
+
+    <dev>
+        <button type="submit" class="btn btn-primary">Update</button>
+    </dev>
+</form>

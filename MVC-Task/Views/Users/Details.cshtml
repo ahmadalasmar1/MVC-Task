@@ -1,0 +1,21 @@
+﻿@{
+    Layout = "_mainLayout";
+}
+@model User
+@if (Model == null)
+{
+    <h1>User Not Found</h1>
+}
+else
+{
+
+    @section MainHeading {
+            Details
+    }
+
+    <h4>Name :@Model.Name</h4>
+    <h4>Age :@Model.Age</h4>
+    <h4>City :@Model.City</h4>
+    <a href="/Users/Index" class="btn btn-outline-secondary">Back to Index</a>
+}
+
